@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Quality Report</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        h1 { color: #2c3e50; }
+        .fail { color: red; font-weight: bold; }
+        .pass { color: green; font-weight: bold; }
+        table { border-collapse: collapse; width: 80%; margin-bottom: 20px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+        th { background-color: #f4f4f4; }
+    </style>
+</head>
+<body>
+
+<h1>   Data Quality Report</h1>
+
+<h2>Executive Summary</h2>
+<p>Total Rules: 4</p>
+<p>Failed Rules: 3</p>
+<p>Pass Rate: 25.0%</p>
+
+<h2>Rule Summary</h2>
+<table>
+<tr>
+    <th>Rule</th>
+    <th>Failed</th>
+    <th>Failure %</th>
+    <th>Status</th>
+</tr>
+
+
+<tr>
+    <td>Amount should be positive</td>
+    <td>21663</td>
+    <td>7.46</td>
+    <td class="fail">
+        FAIL
+    </td>
+</tr>
+
+<tr>
+    <td>Amount should not be null</td>
+    <td>19936</td>
+    <td>6.86</td>
+    <td class="fail">
+        FAIL
+    </td>
+</tr>
+
+<tr>
+    <td>Class should be 0 or 1</td>
+    <td>0</td>
+    <td>0.0</td>
+    <td class="pass">
+        PASS
+    </td>
+</tr>
+
+<tr>
+    <td>V1 should be within range</td>
+    <td>15489</td>
+    <td>5.33</td>
+    <td class="fail">
+        FAIL
+    </td>
+</tr>
+
+
+</table>
+
+<h2>Data Drift Summary</h2>
+<table>
+<tr>
+    <th>Column</th>
+    <th>P-Value</th>
+    <th>KS Drift</th>
+    <th>PSI</th>
+    <th>PSI Status</th>
+</tr>
+
+<tr>
+    <td>Amount</td>
+    <td>0.6302</td>
+    <td>NO</td>
+    <td>0.0001</td>
+    <td>LOW</td>
+</tr>
+
+<tr>
+    <td>V1</td>
+    <td>0.4423</td>
+    <td>NO</td>
+    <td>0.0001</td>
+    <td>LOW</td>
+</tr>
+
+<tr>
+    <td>V2</td>
+    <td>0.7379</td>
+    <td>NO</td>
+    <td>0.0001</td>
+    <td>LOW</td>
+</tr>
+
+</table>
+
+</body>
+</html>

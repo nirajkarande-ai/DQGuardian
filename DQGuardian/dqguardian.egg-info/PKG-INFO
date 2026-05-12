@@ -1,0 +1,11 @@
+Metadata-Version: 2.1
+Name: dqguardian
+Version: 0.1.0
+Summary: Production-grade Data Quality & Drift Detection Framework
+Author: Niraj Karande
+Requires-Python: >=3.9
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Requires-Dist: scipy
+Requires-Dist: jinja2

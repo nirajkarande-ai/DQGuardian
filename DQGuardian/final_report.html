@@ -1,0 +1,50 @@
+
+<h1>Data Quality Report</h1>
+
+<h2>Executive Summary</h2>
+<p>Total Rules: 4</p>
+<p>Failed Rules: 3</p>
+<p>Pass Rate: 25.0%</p>
+
+<h2>Rule Summary</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rule</th>
+      <th>failed</th>
+      <th>failure_rate</th>
+      <th>severity</th>
+      <th>status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Amount should be positive</td>
+      <td>21663</td>
+      <td>7.46</td>
+      <td>high</td>
+      <td>FAIL</td>
+    </tr>
+    <tr>
+      <td>Amount should not be null</td>
+      <td>19936</td>
+      <td>6.86</td>
+      <td>high</td>
+      <td>FAIL</td>
+    </tr>
+    <tr>
+      <td>Class should be 0 or 1</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>high</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>V1 should be within range</td>
+      <td>15489</td>
+      <td>5.33</td>
+      <td>medium</td>
+      <td>FAIL</td>
+    </tr>
+  </tbody>
+</table>

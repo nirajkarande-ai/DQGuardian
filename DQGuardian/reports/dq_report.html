@@ -1,0 +1,139 @@
+
+
+    <!DOCTYPE html>
+
+    <html>
+
+    <head>
+
+        <title>DQGuardian Report</title>
+
+        <style>
+
+            body {
+                font-family: Arial;
+                margin: 40px;
+            }
+
+            h1 {
+                color: #2c3e50;
+            }
+
+            table {
+                border-collapse: collapse;
+                width: 90%;
+            }
+
+            th, td {
+                border: 1px solid #ccc;
+                padding: 10px;
+                text-align: center;
+            }
+
+            th {
+                background-color: #f4f4f4;
+            }
+
+            .FAIL {
+                color: red;
+                font-weight: bold;
+            }
+
+            .PASS {
+                color: green;
+                font-weight: bold;
+            }
+
+        </style>
+
+    </head>
+
+    <body>
+
+        <h1>📊 DQGuardian Report</h1>
+
+        <h2>Executive Summary</h2>
+
+        <p>Total Rules:
+        2</p>
+
+        <p>Failed Rules:
+        1</p>
+
+        <p>Critical Issues:
+        2</p>
+
+        <p>Pass Rate:
+        50.0%</p>
+
+        <h2>Rule Summary</h2>
+
+        <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rule</th>
+      <th>failed</th>
+      <th>failure_rate</th>
+      <th>severity</th>
+      <th>status</th>
+      <th>severity_flag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Amount Positive</td>
+      <td>16298</td>
+      <td>5.61</td>
+      <td>high</td>
+      <td>FAIL</td>
+      <td>🔴</td>
+    </tr>
+    <tr>
+      <td>Class Valid</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>high</td>
+      <td>PASS</td>
+      <td>🔴</td>
+    </tr>
+  </tbody>
+</table>
+
+        <h2>Failure Chart</h2>
+
+        <img src="failure_chart.png"
+        width="700">
+
+        <h2>Drift Summary</h2>
+
+        <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>column</th>
+      <th>p_value</th>
+      <th>psi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Amount</td>
+      <td>0.0000</td>
+      <td>1.1197</td>
+    </tr>
+    <tr>
+      <td>V1</td>
+      <td>0.4632</td>
+      <td>0.0002</td>
+    </tr>
+    <tr>
+      <td>V2</td>
+      <td>0.8951</td>
+      <td>0.0001</td>
+    </tr>
+  </tbody>
+</table>
+
+    </body>
+
+    </html>
+    
